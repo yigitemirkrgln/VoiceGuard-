@@ -1,4 +1,4 @@
-# VoiceGuard-
+# VoiceGuard
 Ses kayıtlarını sentetik (yapay üretilmiş / klonlanmış) ses analizine hazırlayan Windows masaüstü uygulaması.
 VoiceGuard, bir ses dosyasını veya mikrofonla alınan kısa bir kaydı analiz sürecine sokmadan önce doğrular, uygun biçime getirir ve tutarlı bir kullanıcı akışı içinde sunar. Proje; C# ve .NET 8 üzerinde Windows Forms ile geliştirilmiştir.
 Önemli: Analiz modeli henüz sisteme bağlanmamıştır. Uygulamanın ürettiği çıktılar kesin doğrulama veya kanıt niteliği taşımaz. Arayüz, ileride eklenecek bir tespit modelinin yerleştirileceği altyapıyı ve kullanıcı deneyimini kurmayı amaçlar.
