@@ -1,0 +1,11 @@
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\bin\Debug\DeepFakeVcDetectorBeta.exe.config
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\bin\Debug\DeepFakeVcDetectorBeta.exe
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\bin\Debug\DeepFakeVcDetectorBeta.pdb
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.exe
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.pdb
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.Formlar.frmAyarlar.resources
+C:\Users\Bilisim\Desktop\YİĞİT - Deepfake Voice Detector\DeepFakeVcDetectorBeta\obj\Debug\DeepFakeVcDetectorBeta.Anaform.resources
